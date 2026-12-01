@@ -2,6 +2,10 @@ name: Run Tests
 
 on: [ push ]
 
+# The test job only reads the repo; the changie job sets its own permissions.
+permissions:
+  contents: read
+
 jobs:
 
   test:

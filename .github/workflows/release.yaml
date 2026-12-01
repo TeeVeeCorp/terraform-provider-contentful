@@ -2,6 +2,10 @@ name: release
 on:
   workflow_dispatch:
 
+# GoReleaser creates the GitHub release and uploads the build artifacts.
+permissions:
+  contents: write
+
 jobs:
   goreleaser:
     runs-on: ubuntu-latest
