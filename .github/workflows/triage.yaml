@@ -5,6 +5,9 @@ on:
     types:
       - opened
 
+# Uses a GitHub App token, not GITHUB_TOKEN.
+permissions: {}
+
 jobs:
   add_to_project:
     name: Push issue or PR to board
